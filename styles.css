@@ -181,6 +181,46 @@ p a:active {
 
 
 
+
+.propuestas-container {
+    max-width: 1200px;
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    flex-wrap: wrap;
+    padding: 0px;
+}
+.propuesta {
+    display: block;
+    box-sizing: border-box;
+    margin: 10px 0px;
+    padding: 5px 5px;
+    background-color: #0f2033;
+    color: #fff;
+    border: 10px solid #193154;
+    border-radius: 25px;
+    line-height: 30px;
+    font-size: 16px;
+    overflow: hidden;
+}
+.propuestas-container a {
+    text-decoration: none;
+}
+.propuesta h3 {
+    margin: 15px 5px;
+}
+.propuesta p {
+    margin: 15px 5px;
+}
+
+
+
+
+
 .block-container {
     max-width: 1200px;
     margin: 0 auto;
