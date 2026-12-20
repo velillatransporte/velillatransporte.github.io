@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://velillatransporte.github.io/sitemap.xml
